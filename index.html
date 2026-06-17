@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>VARELINK AS | Din partner innen sourcing</title>
+
+    <meta
+      name="description"
+      content="VARELINK AS hjelper bedrifter med sourcing, innkjøp, leverandørutvikling og globale forsyningskjeder."
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+ <!-- TOPPMENY -->
+<header class="topbar">
+  <div class="topbar-container">
+    <div class="logo-wrapper">
+      <a href="index.html" class="logo">
+        <img src="img/logolys.png" alt="VARELINK logo" />
+      </a>
+    </div>
+
+    <nav class="desktop-menu">
+      <ul>
+        <li><a href="#">Min konto</a></li>
+        <li><a href="#">Ordrehistorikk</a></li>
+        <li><a href="#">Produkter</a></li>
+        <li><a href="#">Leverandører</a></li>
+        <li><a href="#">Tjenester</a></li>
+        <li><a href="#">Om oss</a></li>
+        <li><a href="#">Kontakt</a></li>
+        <li><a href="#" class="language">NO</a></li>
+        <li><a href="#">Registrer</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="login-button">Logg inn</a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILMENY -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <nav>
+      <a href="#">Produkter <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Leverandører <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Tjenester <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Min konto <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Ordrehistorikk <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Om oss <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Kontakt <i class="fa-solid fa-arrow-down-long"></i></a>
+      <a href="#">Registrer <i class="fa-solid fa-arrow-down-long"></i></a>
+    </nav>
+
+  </div>
+</div>
+
+<!-- PRODUKTSØK -->
+<section class="product-search-bar">
+  <div class="product-search-container">
+
+    <div class="category-dropdown">
+      <button class="category-button" id="categoryToggle" type="button">
+        <span class="menu-icon">
+          <i class="fa-solid fa-bars"></i>
+        </span>
+
+        <span>Alle produkter</span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+
+      <div class="category-menu" id="categoryMenu">
+        <a href="#"><i class="fa-solid fa-house"></i> Hjemmeprodukter</a>
+        <a href="#"><i class="fa-solid fa-briefcase"></i> Kontorprodukter</a>
+        <a href="#"><i class="fa-solid fa-screwdriver-wrench"></i> Verktøy</a>
+        <a href="#"><i class="fa-solid fa-helmet-safety"></i> Sikkerhetsutstyr</a>
+        <a href="#"><i class="fa-solid fa-boxes-stacked"></i> Lagerutstyr</a>
+        <a href="#"><i class="fa-solid fa-broom"></i> Renholdsprodukter</a>
+        <a href="#"><i class="fa-solid fa-truck-fast"></i> Import & logistikk</a>
+        <a href="#"><i class="fa-solid fa-tags"></i> Kampanjer</a>
+      </div>
+    </div>
+
+    <form class="search-form">
+      <input
+        type="search"
+        placeholder="Søk etter produkt, kategori eller varenummer"
+      />
+
+      <button type="submit" class="search-button">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </form>
+
+    <button class="quick-order-button" type="button">
+      <span>
+        <i class="fa-regular fa-clipboard"></i>
+      </span>
+      <span>Hurtigordre</span>
+      <span class="arrow">
+        <i class="fa-solid fa-chevron-down"></i>
+      </span>
+    </button>
+
+    <a href="#" class="cart-button">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cart-count">0</span>
+    </a>
+
+  </div>
+</section>
+
+
+  
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="just-raw">
+          <h1>Din partner innen sourcing og innkjøp</h1>
+
+          <p>
+            Fra produktjakt til leverandørvalg – vi finner de riktige løsningene
+            slik at du kan handle smartere, raskere og tryggere.
+          </p>
+
+          <a href="#" class="primary-button"> Kom i gang </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-products">
+      <div class="featured-header">
+        <h2>Utvalgte produkter</h2>
+        <a href="#">Se alle produkter</a>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Alle</button>
+        <button class="filter-btn" data-filter="sikkerhet">Sikkerhet</button>
+        <button class="filter-btn" data-filter="verktøy">Verktøy</button>
+        <button class="filter-btn" data-filter="industri">Industri</button>
+        <button class="filter-btn" data-filter="renhold">Renhold</button>
+        <button class="filter-btn" data-filter="kontor">Kontor</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card" data-category="sikkerhet">
+          <img src="img/arbeidshansker.jpeg" alt="Arbeidshansker" />
+          <h3>Arbeidshansker</h3>
+          <p>Sikkerhet</p>
+        </div>
+
+        <div class="product-card" data-category="sikkerhet">
+          <img src="img/vernesko.jpg" alt="Vernesko" />
+          <h3>Vernesko</h3>
+          <p>Sikkerhet</p>
+        </div>
+
+        <div class="product-card" data-category="verktøy">
+          <img src="img/Drillsett.jpeg" alt="Drillsett" />
+          <h3>Drillsett</h3>
+          <p>Verktøy</p>
+        </div>
+
+        <div class="product-card" data-category="industri">
+          <img src="img/Industrideler.jpg" alt="Industrideler" />
+          <h3>Industrideler</h3>
+          <p>Industri</p>
+        </div>
+
+        <div class="product-card" data-category="renhold">
+          <img src="img/Renholdsutstyr.webp" alt="Renholdsutstyr" />
+          <h3>Renholdsutstyr</h3>
+          <p>Renhold</p>
+        </div>
+
+        <div class="product-card" data-category="kontor">
+          <img src="img/kontorvisita.png" alt="Kontorrekvisita" />
+          <h3>Kontorrekvisita</h3>
+          <p>Kontor</p>
+        </div>
+
+        <div class="product-card" data-category="sikkerhet">
+          <img src="img/Vernebriller.webp" alt="Vernebriller" />
+          <h3>Vernebriller</h3>
+          <p>Sikkerhet</p>
+        </div>
+
+        <div class="product-card" data-category="verktøy">
+          <img src="img/Håndverktøy.png" alt="Håndverktøy" />
+          <h3>Håndverktøy</h3>
+          <p>Verktøy</p>
+        </div>
+
+        <div class="product-card" data-category="industri">
+          <img src="img/Lagerutstyr.jpg" alt="Lagerutstyr" />
+          <h3>Lagerutstyr</h3>
+          <p>Industri</p>
+        </div>
+
+        <div class="product-card" data-category="renhold">
+          <img src="img/Desinfeksjon.webp" alt="Desinfeksjon" />
+          <h3>Desinfeksjon</h3>
+          <p>Renhold</p>
+        </div>
+
+        <div class="product-card" data-category="kontor">
+          <img src="img/Emballasje.jpg" alt="Emballasje" />
+          <h3>Emballasje</h3>
+          <p>Kontor</p>
+        </div>
+
+        <div class="product-card" data-category="industri">
+          <img src="img/Maskintilbehør.jpg" alt="Maskintilbehør" />
+          <h3>Maskintilbehør</h3>
+          <p>Industri</p>
+        </div>
+
+        <div class="product-card" data-category="sikkerhet">
+          <img src="img/Hørselvern.jpg" alt="Hørselvern" />
+          <h3>Hørselvern</h3>
+          <p>Sikkerhet</p>
+        </div>
+
+        <div class="product-card" data-category="verktøy">
+          <img src="img/Måleverktøy.webp" alt="Måleverktøy" />
+          <h3>Måleverktøy</h3>
+          <p>Verktøy</p>
+        </div>
+
+        <div class="product-card" data-category="renhold">
+          <img src="img/Papirdispenser.webp" alt="Papir og dispenser" />
+          <h3>Papir og dispenser</h3>
+          <p>Renhold</p>
+        </div>
+
+        <div class="product-card" data-category="kontor">
+          <img src="img/Etiketter.jpg" alt="Etiketter" />
+          <h3>Etiketter</h3>
+          <p>Kontor</p>
+        </div>
+
+        <div class="product-card" data-category="industri">
+          <img src="img/Festemateriell.webp" alt="Festemateriell" />
+          <h3>Festemateriell</h3>
+          <p>Industri</p>
+        </div>
+
+        <div class="product-card" data-category="verktøy">
+          <img src="img/Bitsbor.jpeg" alt="Bits og bor" />
+          <h3>Bits og bor</h3>
+          <p>Verktøy</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bannr">
+      <header class="bn">
+        <div class="just">
+          <h3>Mest populær kategori</h3>
+        </div>
+      </header>
+      <div class="container">
+        <div class="promo-banners">
+          <a href="#" class="promo-card">
+            <img src="img/kont.png" alt="Kontorrekvisita" />
+          </a>
+
+          <a href="#" class="promo-card">
+            <img src="img/hjemme.png" alt="Oppbevaring" />
+          </a>
+
+          <a href="#" class="promo-card">
+            <img src="img/verk.png" alt="Kontorteknologi" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Snarvei</h2>
+        </div>
+
+        <div class="categories-grid">
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-helmet-safety"></i>
+            <span>Sikkerhetsutstyr</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <span>Verktøy</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-box"></i>
+            <span>Emballasje</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-warehouse"></i>
+            <span>Lagerutstyr</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-mug-hot"></i>
+            <span>Kaffe & Kantine</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-chair"></i>
+            <span>Ergonomi</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-pump-soap"></i>
+            <span>Hånddesinfeksjon</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-broom"></i>
+            <span>Renholdsutstyr</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-file-lines"></i>
+            <span>Kontorrekvisita</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Logistikk</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <!-- Kolonne 1 -->
+
+        <div class="footer-col footer-company">
+          <img
+            src="img/logolys.png"
+            alt="VARELINK"
+            class="footer-logo"
+          />
+
+          <p>
+            VARELINK er din partner innen sourcing, innkjøp og
+            leverandørutvikling. Vi hjelper bedrifter med å finne
+            kvalitetsprodukter til konkurransedyktige priser.
+          </p>
+
+          <div class="footer-address">
+            <span>© 2026 VARELINK AS</span>
+
+            <span> Oslo, Norge </span>
+          </div>
+
+          <div class="footer-links-bottom">
+            <a href="#">Personvern</a>
+
+            <a href="#">Vilkår</a>
+          </div>
+        </div>
+
+        <!-- Kolonne 2 -->
+
+        <div class="footer-col">
+          <h4>Produkter</h4>
+
+          <ul>
+            <li><a href="#">Verktøy</a></li>
+
+            <li><a href="#">Sikkerhetsutstyr</a></li>
+
+            <li><a href="#">Kontorprodukter</a></li>
+
+            <li><a href="#">Hjemmeprodukter</a></li>
+
+            <li><a href="#">Lagerutstyr</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolonne 3 -->
+
+        <div class="footer-col">
+          <h4>Tjenester</h4>
+
+          <ul>
+            <li><a href="#">Global sourcing</a></li>
+
+            <li><a href="#">Leverandørsøk</a></li>
+
+            <li><a href="#">Kvalitetskontroll</a></li>
+
+            <li><a href="#">Import & logistikk</a></li>
+
+            <li><a href="#">Private label</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolonne 4 -->
+
+        <div class="footer-col">
+          <h4>Selskap</h4>
+
+          <ul>
+            <li><a href="#">Om oss</a></li>
+
+            <li><a href="#">Kontakt</a></li>
+
+            <li><a href="#">Karriere</a></li>
+
+            <li><a href="#">Blogg</a></li>
+          </ul>
+
+          <div class="footer-socials">
+            <a href="#">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const productCards = document.querySelectorAll(".product-card");
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          filterButtons.forEach((btn) => btn.classList.remove("active"));
+          button.classList.add("active");
+
+          const filterValue = button.getAttribute("data-filter");
+
+          productCards.forEach((card) => {
+            const category = card.getAttribute("data-category");
+
+            if (filterValue === "all" || filterValue === category) {
+              card.classList.remove("hide");
+            } else {
+              card.classList.add("hide");
+            }
+          });
+        });
+      });
+    </script>
+
+    <script>
+  const categoryToggle = document.getElementById("categoryToggle");
+  const categoryMenu = document.getElementById("categoryMenu");
+
+  categoryToggle.addEventListener("click", function (e) {
+    e.stopPropagation();
+    categoryMenu.classList.toggle("active");
+    categoryToggle.classList.toggle("active");
+  });
+
+  document.addEventListener("click", function () {
+    categoryMenu.classList.remove("active");
+    categoryToggle.classList.remove("active");
+  });
+
+  categoryMenu.addEventListener("click", function (e) {
+    e.stopPropagation();
+  });
+</script>
+
+<script>
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  mobileMenuBtn.addEventListener("click", () => {
+    mobileMenuBtn.classList.toggle("active");
+    mobileMenu.classList.toggle("active");
+    document.body.classList.toggle("menu-open");
+  });
+</script>
+  </body>
+</html>
